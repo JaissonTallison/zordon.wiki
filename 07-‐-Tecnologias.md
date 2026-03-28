@@ -1,4 +1,4 @@
-# 07 - Tecnologias
+# Tecnologias
 
 ## Backend
 
