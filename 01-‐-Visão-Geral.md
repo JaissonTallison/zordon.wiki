@@ -1,4 +1,4 @@
-# 01 - Visão Geral
+# Visão Geral
 
 O ZORDON é um sistema de inteligência operacional baseado em regras determinísticas, projetado para atuar de forma contínua sobre dados empresariais.
 
