@@ -1,4 +1,4 @@
-# 04 - Modelagem de Dados
+# Modelagem de Dados
 
 O ZORDON utiliza banco de dados relacional para garantir consistência e rastreabilidade.
 
