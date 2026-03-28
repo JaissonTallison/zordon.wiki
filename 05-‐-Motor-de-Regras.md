@@ -1,4 +1,4 @@
-# 05 - Motor de Regras
+# Motor de Regras
 
 O motor de regras é responsável por aplicar lógica de negócio sobre os dados.
 
