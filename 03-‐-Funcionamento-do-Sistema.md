@@ -1,4 +1,4 @@
-# 03 - Funcionamento do Sistema
+# Funcionamento do Sistema
 
 O sistema opera de forma contínua, executando análises baseadas em regras sobre os dados disponíveis.
 
