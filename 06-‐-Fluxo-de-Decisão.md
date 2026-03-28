@@ -1,4 +1,4 @@
-# 06 - Fluxo de Decisão
+# Fluxo de Decisão
 
 O sistema transforma dados em decisões estruturadas.
 
