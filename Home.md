@@ -4,6 +4,21 @@ O ZORDON é um sistema de inteligência operacional projetado para analisar dado
 
 ---
 
+## Sobre o Sistema
+O que é?
+
+Um sistema que analisa dados empresariais e recomenda ações automaticamente.
+
+Por que?
+
+Empresas possuem dados, mas têm dificuldade em interpretar essas informações e tomar decisões rápidas e eficientes.
+
+Como funciona?
+
+O sistema coleta dados, aplica regras de negócio, identifica problemas e gera recomendações estruturadas.
+
+---
+
 ##  Propósito
 
 O sistema foi desenvolvido com o objetivo de reduzir a dependência da análise manual de dados, permitindo que decisões sejam estruturadas automaticamente a partir de informações operacionais.
