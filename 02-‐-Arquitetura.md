@@ -1,4 +1,4 @@
-# 02 - Arquitetura
+# Arquitetura
 
 O ZORDON segue o modelo de **monolito modular**, no qual o sistema é estruturado em módulos independentes dentro de uma única aplicação.
 
